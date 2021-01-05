@@ -1,1 +1,1 @@
-https://www.youtube.com/watch?v=0gQZ20m5Olw&ab_channel=BerkayAbay
+"OpenGL_Deneme.rar" in this file you can find C# Codes for the simulation also you can find TwinCAT codes in "TC3_deltarobotprojects.rar" file.
